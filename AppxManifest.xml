@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10" xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10" xmlns:mp="http://schemas.microsoft.com/appx/2014/phone/manifest" IgnorableNamespaces="uap mp">
+  <Identity Name="Branch.GitClient.UWP" Publisher="CN=BranchDev" Version="1.7.1.0" ProcessorArchitecture="ARCH_TOKEN"/>
+  <mp:PhoneIdentity PhoneProductId="c112c207-610d-450c-a92f-0c04c3e0ba69" PhonePublisherId="00000000-0000-0000-0000-000000000000"/>
+  <Properties>
+    <DisplayName>Branch for GitHub</DisplayName>
+    <PublisherDisplayName>BranchDev</PublisherDisplayName>
+    <Logo>Assets\Store.png</Logo>
+  </Properties>
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Universal" MinVersion="10.0.15063.0" MaxVersionTested="10.0.16299.0"/>
+    <PackageDependency Name="Microsoft.VCLibs.140.00" MinVersion="14.0.0.0" Publisher="CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"/>
+  </Dependencies>
+  <Resources><Resource Language="zh-cn"/></Resources>
+  <Applications>
+    <Application Id="App" Executable="Branch.exe" EntryPoint="Branch.App">
+      <uap:VisualElements DisplayName="Branch for GitHub" Description="GitHub 非官方客户端" BackgroundColor="#164B41" Square150x150Logo="Assets\Tile.png" Square44x44Logo="Assets\Icon.png">
+        <uap:SplashScreen Image="Assets\Splash.png" BackgroundColor="#164B41"/>
+      </uap:VisualElements>
+      <Extensions>
+        <uap:Extension Category="windows.protocol">
+          <uap:Protocol Name="branch-github"><uap:DisplayName>Branch for GitHub</uap:DisplayName></uap:Protocol>
+        </uap:Extension>
+      </Extensions>
+    </Application>
+  </Applications>
+  <Capabilities><Capability Name="internetClient"/><Capability Name="privateNetworkClientServer"/></Capabilities>
+</Package>

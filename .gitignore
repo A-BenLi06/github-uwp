@@ -1,0 +1,8 @@
+build/
+Branch/
+Release/
+x64/
+ARM/
+.vs/
+*.log
+*.user
